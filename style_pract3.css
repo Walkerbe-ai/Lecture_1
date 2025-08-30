@@ -1,0 +1,15 @@
+html.body{
+    margin: 0;
+    padding: 0;
+}
+
+.Shapka{
+    width: auto;
+    height: 150px;
+
+}
+
+.Practo{
+    display:block;
+    margin:auto;
+}

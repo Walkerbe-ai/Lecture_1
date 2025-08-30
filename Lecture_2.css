@@ -1,0 +1,20 @@
+p>a{
+  /* color: red !important;   */ 
+}
+
+p:hover{
+    color: aqua;
+}
+
+/* псевдометоды */
+/* :focus
+:first-child (last-child)
+:link:visited */
+
+/* первая строка абзаца например */
+/* ::first-line */
+/* псевдоэлементы */
+/* ::after
+::before
+::first-letter 
+::placeholder */
